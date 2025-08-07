@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <!-- bs cdn -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <!-- js cdn -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+    <!-- fontawesome link -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- custom cdn -->
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <!-- navbar start -->
+    <nav class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="navbar-brand text-gradient fw-bold fs-3" href="#">TrendCart</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        
+        <li class="nav-item">
+          <a class="nav-link" href="#">Home</a>
+        </li>
+
+         <li class="nav-item">
+          <a class="nav-link" href="./index.html">About</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="./signin.html">Login</a>
+        </li>
+
+         <li class="nav-item">
+          <a class="nav-link" href="./product_list.html">Product</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#">Contact</a>
+        </li>
+
+         <li class="nav-item">
+          <a class="nav-link" href="./cart-summary.html">Cart</a>
+        </li>
+       
+      </ul>
+    </div>
+  </div>
+</nav>
+    <!-- navbar end -->
+
+    <!-- cart section starts -->
+     <div class="container">
+        <div class="row">
+           <div class="col-8 cart-card mt-5">
+            <h4 class="text-dark mt-4 fw-bold ms-2">Shopping Cart</h4>
+            <div class="container d-flex mt-5">
+              <img class="order-image" src="./images/rohan-lkizfYW3ohw-unsplash.jpg" alt="">
+             <p class="mt-4 ms-5 fw-bold text-dark">Apple iPhone 15 Pro</p>
+              <p class="mt-4 ms-5 text-dark">- <button class="">1</button> +</p>
+             <p class="mt-4 ms-5 fw-bold text-dark">₹1,33,000</p>
+            </div>
+             <div class="container d-flex mt-5">
+              <img class="order-image" src="./images/sven-brandsma-GZ5cKOgeIB0-unsplash.jpg" alt="">
+             <p class="mt-4 ms-5 fw-bold text-dark">JT Premium Sofa Set</p>
+              <p class="mt-4 ms-5 text-dark">- <button class="">1</button> +</p>
+             <p class="mt-4 ms-5 fw-bold text-dark">₹25,599</p>
+            </div>
+            
+           </div>
+           <div class="col-4 cart-card2 mt-5">
+            <h4 class="text-white mt-4 fw-bold ms-2">Summary</h4>
+            <hr>
+            <div class="container d-flex mt-3  cartalign">
+                <h5>Subtotal</h5>
+                <h5 >₹158599</h5>
+            </div>
+            <div class="container d-flex mt-3  cartalign">
+                <h5>Discount</h5>
+                <h5>₹15000</h5>
+            </div>
+            <div class="container d-flex mt-3  cartalign">
+                <h5>Delivery</h5>
+                <h5>₹1000</h5>
+            </div>
+            <div class="container d-flex mt-3  cartalign">
+                <h5>Tax</h5>
+                <h5 >₹2000</h5>
+            </div>
+            <div class="container d-flex mt-3 cartalign">
+                <h5>Total</h5>
+                <h5>₹146599</h5>
+            </div>
+            <hr>
+            <div class="text-center">
+                <button class="btn">Proceed to Pay</button>
+            </div>
+           </div>
+        </div>
+     </div>
+    <!-- cart section ends -->
